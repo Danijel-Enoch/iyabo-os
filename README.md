@@ -1,4 +1,4 @@
-# CryptOS: Live offline OS for cryptocurrencies
+# iyaboOS: Live offline OS for cryptocurrencies
 
 - Run directly from a DVD or USB stick securely without internet
   connection.
@@ -7,7 +7,7 @@
 
 - Inspired by [BitKey](https://bitkey.io/).
 
-- Based on the amazing [NixOS](https://nixos.org/). CryptOS is just NixOS with a
+- Based on the amazing [NixOS](https://nixos.org/). iyaboOS is just NixOS with a
   specific configuration.
 
 - Runs [XFCE](https://xfce.org/) by default.
@@ -15,19 +15,19 @@
 
 ## Instructions
 
-The following sketched steps explain one way to use CryptOS:
+The following sketched steps explain one way to use iyaboOS:
 
 1. Use public keys on an online computer to create the transactions. Store them
    on a USB stick with encrypted private keys.
 
-2. Open an offline computer running CryptOS from another USB stick.
+2. Open an offline computer running iyaboOS from another USB stick.
 
-3. Read and sign the transactions on CryptOS.
+3. Read and sign the transactions on iyaboOS.
 
 4. Copy the signed transaction to some online device by using the USB stick or by
    scanning the QR code.
 
-5. Check the transaction data (so you don't need to trust CryptOS) and broadcast
+5. Check the transaction data (so you don't need to trust iyaboOS) and broadcast
    it.
 
 NOTE: The private keys can be stored encrypted on the online computer and
@@ -57,8 +57,8 @@ Requirement: nix installed.
 Clone this repo:
 
 ```
-git clone https://github.com/jluttine/CryptOS.git
-cd CryptOS
+git clone https://github.com/jluttine/iyaboOS.git
+cd iyaboOS
 ```
 
 Build the ISO image:
@@ -129,13 +129,13 @@ press Tab when distro options are listed after boot and then append ` forcepae`
 to the string.
 
 In general, keep view keys in an online computer and spend keys (encrypted) in
-some USB stick so the offline live CryptOS can read the spend keys and sign
+some USB stick so the offline live iyaboOS can read the spend keys and sign
 transactions.
 
 
 ### Bitcoin (Electrum)
 
-#### Create a wallet (offline live CryptOS)
+#### Create a wallet (offline live iyaboOS)
 
 TODO
 
@@ -157,7 +157,7 @@ TODO
    stick (or save elsewhere and then copy to a USB stick). Safely remove the USB
    stick.
 
-#### Sign the transaction (offline live CryptOS)
+#### Sign the transaction (offline live iyaboOS)
 
 1. Start Electrum ("Applications" -> "Internet" -> "Electrum Bitcoin Wallet").
    For the start-up wizard choose auto-connecting to a server and browse your
@@ -188,7 +188,7 @@ TODO
 
 ### Monero
 
-#### Create a spend wallet (offline live CryptOS)
+#### Create a spend wallet (offline live iyaboOS)
 
 TODO
 
@@ -213,7 +213,7 @@ TODO
    `unsigned_monero_tx` to a USB stick. The files are located under the
    directory you are running the Monero wallet.
 
-#### Sign the transaction (offline live CryptOS)
+#### Sign the transaction (offline live iyaboOS)
 
 1. Plug-in the USB stick(s) that contain the wallet file and the files created
    on the online computer.
@@ -232,9 +232,9 @@ TODO
 5. Copy the signed transaction file `signed_monero_tx` and the key images file
    `monero_key_images` to the USB stick.
 
-6. Exit Monero wallet with `q` and shut down CryptOS. (Or shut down CryptOS only
+6. Exit Monero wallet with `q` and shut down iyaboOS. (Or shut down iyaboOS only
    after successfull broadcasting in case you need to make some fixes on
-   CryptOS.)
+   iyaboOS.)
 
 #### Broadcast the transaction (online computer)
 

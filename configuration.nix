@@ -6,8 +6,8 @@
     root = {
       password = null;
     };
-    cryptos = {
-      description = "CryptOS User";
+    iyabo = {
+      description = "Iyabo User";
       isNormalUser = true;
       extraGroups = [ "wheel" ];
       password = "";
@@ -29,7 +29,7 @@
       # Automatically log in
       autoLogin = {
         enable = true;
-        user = "cryptos";
+        user = "iyabo";
       };
 
     };

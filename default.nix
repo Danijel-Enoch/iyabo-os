@@ -37,8 +37,8 @@ let
     ];
 
     # ISO naming.
-    isoImage.isoName = "cryptos-${version}-${pkgs.stdenv.system}.iso";
-    isoImage.volumeID = lib.substring 0 11 "CRYPTOS_ISO";
+    isoImage.isoName = "iyaboOS-${version}-${pkgs.stdenv.system}.iso";
+    isoImage.volumeID = lib.substring 0 11 "iyaboOS_ISO";
     isoImage.appendToMenuLabel = " Live System";
 
     # EFI and USB booting
@@ -59,12 +59,12 @@ let
     # format.
     environment.etc."os-release".text = lib.mkForce
       ''
-        NAME=CryptOS
-        ID=cryptos
+        NAME=iyaboOS
+        ID=iyaboOS
         VERSION="${version}"
         VERSION_CODENAME=${version}
         VERSION_ID="${version}"
-        PRETTY_NAME="CryptOS ${version}"
+        PRETTY_NAME="iyaboOS ${version}"
       '';
 
   };
